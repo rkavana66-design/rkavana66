@@ -1,4 +1,4 @@
-# rkavana66
+
 ## 🛠️ Tech Stack
 
 <p align="center">
@@ -12,15 +12,15 @@
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=rkavana66&show_icons=true&theme=tokyonight" alt="github stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=rkavana66-design&show_icons=true&theme=tokyonight" alt="github stats" />
     </td>
     <td>
-      <img src="https://streak-stats.demolab.com?user=rkavana66&theme=tokyonight" alt="streak" />
+      <img src="https://streak-stats.demolab.com?user=rkavana66-design&theme=tokyonight" alt="streak" />
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rkavana66&layout=compact&theme=tokyonight" alt="top languages" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rkavana66-design&layout=compact&theme=tokyonight" alt="top languages" />
     </td>
   </tr>
 </table>
@@ -28,7 +28,7 @@
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rkavana66&style=flat-square" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=rkavana66-design&style=flat-square" alt="profile views" />
 </p>
 
 ---
